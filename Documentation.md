@@ -72,10 +72,22 @@ This section displays a few quick stats of your avatar. Each element displays 2 
 
 **Currently Displayed:**
 1. **Avatar Name** - The name of your avatar object. Probably..
-2. **** - 
-2. **** - 
-2. **** - 
-2. **** - 
-2. **** - 
+2. **Skinned Mesh Renderers** - The number of `SkinnedMeshRenderer` components on your Avatar.
+3. **Mesh Renderers** - The number of `Mesh Renderer` components with associated `Mesh Filter` components that have their mesh set on your Avatar and all of it's children.
+4. **Triangles** - The number of `Triangles` of all the meshes associated with your avatar.
+5. **Used Material Slots** - The number of `Material Slots` with their materials set, on all the `SkinnedMeshRenderer` and `MeshRenderer` components on your Avatar and all of it's children.
+6. **Unique Materials** - The number of `Unique Materials` in use between `all the renderers` on your Avatar and `all of it's children`.
+7. **Shaders** - The number of `Unique Shaders` in use between all the `Materials` that are in use on `all the renderers` on your Avatar and `all of it's children`.
+8. **Dynamic Bone Transforms** - The number of `DynamicBone Transforms` on your Avatar. This counts `all the Transforms` from the `Root` to all of it's children, minus the `Excluded Transforms` and `all of their children`.
+9. **Dynamic Bone Colliders** - This counts the number of `DynamicBoneCollider` components on your Avatar and `all of it's children`.
+10. **Collider Affected Transforms** - This counts the number of `DynamicBone Transforms` that have `DynamicBoneColliders` associated with them, and that can interact.
+11. **Particle Systems** - This counts the number of `Particle Systems` on your Avatar and all of it's children.
+12. **Max Particles** - This counts the `Max Particle` values from all the `Particle Systems` on your Avatar and `all of it's children`. 
 
-Current stats displayed:
+### Misc
+This section currently `only appears` if your project is missing `DynamicBones`. To fix this add the latest version of `DynamicBones` to your project. Importing them should cause the `_DependecyChecker` (Yes, I know it's misspelled) to check for `DynamicBones` again and a few things happen:
+* If they're not found, `PumkinsAvatarTools.cs` is appended with `#define NO_BONES` which will allow `DynamicBones` to be completely ignored.
+* If they're found, `DynamicBoneCollider.cs` is checked in case it's an old version and if it is, the top of `PumkinsAvatarTools.cs` is appended with `#define OLD_BONES` which will allow the script to work with the old version.
+*If they're found and aren't an old version, either `#define`s are stripped from the main script file and full functionality is restored.
+
+Whenever scripts are recompiled the DynamicBones check is automatically performed, but it can also be triggered by clicking the `Search for Dynamic Bones` button. Once they're detected, the menu disappears.
