@@ -1,4 +1,4 @@
-# Welcome to Pumkin's Avatar Tools' Documentation
+## Pumkin's Avatar Tools Documentation
 Pumkin's Avatar Tools is a Unity editor script that provides a set of tools to automate and simplify certain avatar setup tasks within Unity.
 This Wiki goes over all the functionality of the tool, in detail.
 
