@@ -2,6 +2,10 @@
 Pumkin's Avatar Tools is a Unity editor script that provides a set of tools to automate and simplify certain avatar setup tasks within Unity.
 This Wiki goes over all the functionality of the tool, in detail.
 
+How the tool looks like: [Here](https://puu.sh/C3GGb/5d96267e73.png)
+
+(Very) Outdated Video Example: [Here](https://puu.sh/BZMGY/53e5dad7c3.mp4)
+
 ### Installation:
 Grab the latest Unity Package from the [releases page](https://github.com/rurre/PumkinsAvatarTools/releases/) and run it. 
 You will be prompted to import 2 files. `PumkinsAvatarTools.cs` and `_DependencyChecker.cs`. 
