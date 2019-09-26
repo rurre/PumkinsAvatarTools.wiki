@@ -135,7 +135,7 @@ The 'Copy Text' can be used to copy the stats text to your clipboard.
 12. **Max Particles** - This counts the `Max Particle` values from all the `Particle Systems` on your Avatar and `all of it's children`. 
 13. **Overall Performance** - This shows your avatar's total Performance Rank.
 
-###Thumbnails
+### Thumbnails
 This section allows you to change your thumbnails before uploading your avatar. You must be in play mode and uploading an avatar for this to become active.
 
 * **Overlay Camera Image** - This allows you to put an image over the thumbnail camera's view. A transparent image will work like an overlay and an opaque one will completely cover the camera. The `Browse` button will allow you to select the image you want, and the `x` button will clear it.
