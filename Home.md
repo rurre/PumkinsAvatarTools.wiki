@@ -24,7 +24,7 @@ When using the `Select from Scene` button, any child of the Avatar can be select
 
 If you tick `Use Scene Selection` you can select an avatar by just clicking on the in the scene. Clicking in the hierarchy doesn't work yet, however.
 
-## There are  main sections to this tool:
+## There are 4 main sections to this tool:
 
 ### Tools
 This menu allows you to perform actions on your Selected Avatar.
