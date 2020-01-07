@@ -4,10 +4,6 @@ This Wiki goes over all the functionality of the tool, in detail.
 
 If you need more help or want to offer `suggestions` or `bug reports` and for some reason don't want to post here, you can join my new [Discord server](https://discord.gg/7vyekJv) and do that there. See you there!
 
-How the tool looks like: [Here](https://puu.sh/C3GGb/5d96267e73.png)
-
-(Very) Outdated Video Example: [Here](https://puu.sh/BZMGY/53e5dad7c3.mp4)
-
 ### Installation:
 Grab the latest Unity Package from the [releases page](https://github.com/rurre/PumkinsAvatarTools/releases/) and run it. 
 You will be prompted to import a few files.
