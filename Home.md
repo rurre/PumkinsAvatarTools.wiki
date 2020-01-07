@@ -207,7 +207,7 @@ This section allows you to create presets for your thumbnails to be used when up
 * **Poses** - This menu allows you to save and load your Avatar's pose
 	* **Try to Fix Pose Sinking** - If your avatar sinks into the ground when loading a pose preset, try changing this setting.
 	
-	* **Open Pose Editor** - Opens the `Pose Editor`. Check the Pose Editor wiki page for more info.
+	* **Open Pose Editor** - Opens the `Pose Editor`. Check the [Pose Editor](https://github.com/rurre/PumkinsAvatarTools/wiki/Pose-Editor) wiki page for more info.
 	
   * **Preset** - This allows you to save and load your Avatar's current pose.     
 	* **Load Preset** - This will load the preset that's currently selected in the drop down menu. It will set your avatar's pose.
